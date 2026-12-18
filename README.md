@@ -73,9 +73,9 @@ These figures are **outputs observed in this project's SQL result screenshots**.
 - Maharashtra: **48** seats.
 - West Bengal: **42** seats; Bihar: **40** seats; Tamil Nadu: **39** seats.
 
-![Total parliamentary seats](Screenshots/01_Total_Seats.png)
+![Total parliamentary seats](ScreenShots/01_Total_Seats.png)
 
-![State-wise seats](Screenshots/02_Statewise_Seats.png)
+![State-wise seats](ScreenShots/02_Statewise_Seats.png)
 
 ### Alliance Performance
 
@@ -88,7 +88,7 @@ These figures are **outputs observed in this project's SQL result screenshots**.
 
 Alliance affiliation is based on the party-name lists classified within this project. Validate those lists when interpreting the results.
 
-![Alliance performance](Screenshots/03_Alliance_Performance.png)
+![Alliance performance](ScreenShots/03_Alliance_Performance.png)
 
 ### Maharashtra Party Performance
 
@@ -105,19 +105,19 @@ Alliance affiliation is based on the party-name lists classified within this pro
 
 This is **party representation among winning constituencies**, not a count of all parties that contested.
 
-![Maharashtra party performance](Screenshots/04_Party_Performance.png)
+![Maharashtra party performance](ScreenShots/04_Party_Performance.png)
 
 ### Constituency Winners and Runners-Up
 
 A CTE using `ROW_NUMBER() OVER (PARTITION BY Constituency_ID ORDER BY vote_total DESC)` ranked candidate vote totals within constituencies. Conditional aggregation presented the winner and runner-up side by side. The displayed output contains **48 Maharashtra constituencies**. Candidate rankings require validation for duplicate join matches and ties.
 
-![Winners and runners-up in Maharashtra](Screenshots/05_Winning_Candidates.png)
+![Winners and runners-up in Maharashtra](ScreenShots/05_Winning_Candidates.png)
 
 ### Top 10 EVM Vote Recipients by Constituency
 
 The candidate vote analysis selects one top EVM vote recipient per constituency, then orders those leaders nationally and returns the top ten. This is a ranking of **EVM votes**, not necessarily overall winners based on combined votes.
 
-![Top ten EVM vote recipients](Screenshots/06_Candidate_Vote_Analysis.png)
+![Top ten EVM vote recipients](ScreenShots/06_Candidate_Vote_Analysis.png)
 
 ### Maharashtra Election Summary
 
@@ -134,7 +134,7 @@ The candidate vote analysis selects one top EVM vote recipient per constituency,
 
 **Metric definitions:** `COUNT(DISTINCT Candidate)` measures distinct names rather than necessarily distinct candidate entries. The seven-party figure uses winner-party IDs and does **not** establish the number of parties that contested in Maharashtra. Vote totals assume the imported data and joins do not duplicate candidate records.
 
-![Maharashtra election summary](Screenshots/07_Maharashtra_Election_Summary.png)
+![Maharashtra election summary](ScreenShots/07_Maharashtra_Election_Summary.png)
 
 ## Repository Structure
 
